@@ -52,29 +52,3 @@ window.addEventListener('DOMContentLoaded', event => {
     });
 
 });
-
-const codeBg = document.querySelector('.code-bg');
-
-const codeSnippets = [
-  'const dev = "Tchitara";',
-  'function buildUI() {',
-  '  return <App />;',
-  '}',
-  'npm install success',
-  'git commit -m "init"',
-  'display: flex;',
-  'border-radius: 8px;',
-  'console.log("hello");',
-  'async function fetch() {',
-  '  await getData();',
-  '}',
-  '.container { width: 100%; }',
-  'import React from "react";',
-];
-
-let content = '';
-for (let i = 0; i < 200; i++) {
-  content += codeSnippets[i % codeSnippets.length] + '&nbsp;&nbsp;&nbsp;';
-}
-
-codeBg.innerHTML = content;
